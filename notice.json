@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "updated_at": "2026-12-16T12:00:00Z",
-  "ad_force_show": false,
+  "ad_force_show": true,
   "ad_rotate_seconds": 10,
   "announcements": [],
   "ads": [
